@@ -24,8 +24,8 @@
 10. [License](license)
 11. [Terms & Conditions](terms-&-conditions)
 
-Copyright (C) Compagnon Agency - All Rights Reserved.
-Unauthorized copying of this plugin, via any medium is strictly prohibited.
+Copyright (C) Compagnon Agency - All Rights Reserved.\
+Unauthorized copying of this plugin, via any medium is strictly prohibited.\
 Proprietary and confidential.
 
 Written by Falko Joseph <falko@compagnon.agency>, March 2021
