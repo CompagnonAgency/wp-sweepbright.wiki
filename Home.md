@@ -2,6 +2,12 @@
 
 3rd party WordPress plugin for SweepBright.
 
+## Requirements
+
+- PHP 7.1+
+- [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/pro/)
+- Yearly license (€99/year). Contact our [sales](info@compagnon.agency) to grab your copy
+
 ## Features
 
 - Seamless synchronization between properties
