@@ -27,4 +27,4 @@
 Copyright (C) Compagnon Agency - All Rights Reserved.\
 Unauthorized copying of this plugin, via any medium is strictly prohibited.
 
-Written by Falko Joseph <falko@compagnon.agency>, March 2021
+Last edited by Falko Joseph <falko@compagnon.agency>, March 2021
