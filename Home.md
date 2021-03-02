@@ -6,7 +6,9 @@
 
 - PHP 7.1+
 - [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/pro/)
-- Yearly license (€99,00 annually, per website). Contact [sales](info@compagnon.agency) to retrieve your license
+- Yearly license (€99,00 annually, per website).
+
+In order to retrieve your license, please contact [sales](info@compagnon.agency).
 
 ## Features
 
@@ -36,4 +38,4 @@ Unauthorized copying of this plugin, via any medium is strictly prohibited.
 
 Last edited by Falko Joseph <falko@compagnon.agency>, March 2021
 
-[[https://compagnon.agency/wp-content/themes/compagnon/assets/img/sweepbright.png | width=130px | alt=Compagnon SweepBright Certified Partner]]
+[[https://compagnon.agency/wp-content/themes/compagnon/assets/img/sweepbright.png | width=150px | alt=Compagnon SweepBright Certified Partner]]
