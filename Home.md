@@ -29,3 +29,5 @@ Copyright (C) Compagnon Agency - All Rights Reserved.\
 Unauthorized copying of this plugin, via any medium is strictly prohibited.
 
 Last edited by Falko Joseph <falko@compagnon.agency>, March 2021
+
+[sweepbright-partner]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Compagnon - SweepBright Certified Partner"
