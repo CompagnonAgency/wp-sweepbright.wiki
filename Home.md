@@ -29,9 +29,8 @@
 7. [Helpers](7.-helpers)
 8. [Filtering properties](8.-filtering-properties)
 9. [Multilanguage](9.-multilanguage)
-10. [REST API (JSON)](10.-REST-API-JSON)
-11. [License](license)
-12. [Terms & Conditions](terms-&-conditions)
+10. [License](license)
+11. [Terms & Conditions](terms-&-conditions)
 
 ## 2. License
 
