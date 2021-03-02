@@ -1,5 +1,15 @@
 # WP SweepBright PRO
 
+3rd party WordPress plugin for SweepBright.
+
+## Features
+
+- Seamless synchronization between properties
+- Integration with [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/pro/) for easy data manipulation
+- Ability to return JSON
+- Built-in contact form synchronization with SweepBright
+- Easy multi-language support
+
 ## Table of Contents
 
 1. [Changelog](1.-changelog)
@@ -13,3 +23,9 @@
 9. [REST API (JSON)](9.-REST-API-JSON)
 10. [License](license)
 11. [Terms & Conditions](terms-&-conditions)
+
+Copyright (C) Compagnon Agency - All Rights Reserved.
+Unauthorized copying of this plugin, via any medium is strictly prohibited.
+Proprietary and confidential.
+
+Written by Falko Joseph <falko@compagnon.agency>, March 2021
