@@ -30,6 +30,4 @@ Unauthorized copying of this plugin, via any medium is strictly prohibited.
 
 Last edited by Falko Joseph <falko@compagnon.agency>, March 2021
 
-![sweepbright-partner](https://compagnon.agency/wp-content/themes/compagnon/assets/img/sweepbright.png|height=100)
-
-[[https://compagnon.agency/wp-content/themes/compagnon/assets/img/sweepbright.png | width=100px | alt=Bridge]]
+[[https://compagnon.agency/wp-content/themes/compagnon/assets/img/sweepbright.png | width=130px | alt=Bridge]]
