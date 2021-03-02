@@ -4,13 +4,13 @@
 
 ## 1. Introduction
 
-### 1.2. Requirements
+### 1.1. Requirements
 
 - PHP 7.1+
 - [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/pro/)
 - Yearly license (€99,00 annually, per website).
 
-### 1.3. Features
+### 1.2. Features
 
 - Seamless synchronization between properties
 - Integration with [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/pro/) for easy data manipulation
@@ -18,7 +18,7 @@
 - Built-in contact form synchronization with SweepBright
 - Easy multi-language support
 
-### 1.4. Table of Contents
+### 1.3. Table of Contents
 
 1. [Changelog](1.-changelog)
 2. [Installation](2.-installation)
