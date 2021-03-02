@@ -20,9 +20,10 @@
 6. [Retrieving data](6.-retrieving-data)
 7. [Helpers](7.-helpers)
 8. [Filtering properties](8.-filtering-properties)
-9. [REST API (JSON)](9.-REST-API-JSON)
-10. [License](license)
-11. [Terms & Conditions](terms-&-conditions)
+9. [Multilanguage](9.-multilanguage)
+10. [REST API (JSON)](10.-REST-API-JSON)
+11. [License](license)
+12. [Terms & Conditions](terms-&-conditions)
 
 Copyright (C) Compagnon Agency - All Rights Reserved.\
 Unauthorized copying of this plugin, via any medium is strictly prohibited.
