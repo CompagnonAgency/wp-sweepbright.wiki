@@ -8,8 +8,6 @@
 - [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/pro/)
 - Yearly license (€99,00 annually, per website).
 
-In order to retrieve your license, please contact [sales](info@compagnon.agency).
-
 ## Features
 
 - Seamless synchronization between properties
@@ -33,7 +31,23 @@ In order to retrieve your license, please contact [sales](info@compagnon.agency)
 11. [License](license)
 12. [Terms & Conditions](terms-&-conditions)
 
-Copyright (C) Compagnon Agency - All Rights Reserved.\
+## Why a yearly license?
+
+SweepBright uses [webhooks](https://en.wikipedia.org/wiki/Webhook) for publishing properties to your website.
+The webhook for publishing properties is responsible for retrieving and storing all of the property's information and store it in a database.
+
+We've noticed that webhooks aren't always fully reliable. Especially when you're dealing with a lot of scheduled publications on larger or very active real estate websites.
+
+We've solved this by creating our own webhook server which acts as a "man in the middle" between SweepBright and your own website.
+When a publication is scheduled within SweepBright it will first connect to our webhook server and afterwards schedule it for publication back to your website. One of the benefits of our webhook server is reliability by scheduling one publication at a time so that it doesn't overload your website, resulting in a time-out error.
+
+## How to get a license?
+
+In order to retrieve your license, please contact [sales](info@compagnon.agency).
+
+## Copyright
+
+Copyright (C) Intellectual property of Compagnon Agency - All Rights Reserved.\
 Unauthorized copying of this plugin, via any medium is strictly prohibited.
 
 Last edited by Falko Joseph <falko@compagnon.agency>, March 2021
