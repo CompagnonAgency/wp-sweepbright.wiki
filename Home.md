@@ -47,8 +47,9 @@ In order to retrieve your license, please contact [sales](info@compagnon.agency)
 
 ## Copyright
 
-Copyright (C) Intellectual property of Compagnon Agency - All Rights Reserved.\
+Copyright (C) Compagnon Agency - All Rights Reserved.\
 Unauthorized copying of this plugin, via any medium is strictly prohibited.
+This plugin is intellectual property of Compagnon and may not be redistributed.
 
 Last edited by Falko Joseph <falko@compagnon.agency>, March 2021
 
