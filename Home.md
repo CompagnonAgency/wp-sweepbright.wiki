@@ -1,1 +1,5 @@
-Welcome to the wp-sweepbright wiki!
+# WP SweepBright PRO
+
+## Table of Contents
+
+- [1. Changelog](Changelog)
