@@ -76,9 +76,4 @@ Our product is provided “as is” without warranty of any kind, expressed or i
 
 Copyright (C) Compagnon Agency - All Rights Reserved.
 
-- You may not claim intellectual or exclusive ownership rights to our product
-- This product and all of its contents are intellectual property of Compagnon Agency
-- Unauthorized copying of this plugin, via any medium is strictly prohibited
-- This product may not be redistributed
-
 [[https://compagnon.agency/wp-content/themes/compagnon/assets/img/sweepbright.png | width=150px | alt=Compagnon SweepBright Certified Partner]]
