@@ -51,7 +51,7 @@ Whenever a publication is scheduled in SweepBright it will first connect to our 
 - Dedicated webhook server
 - Support via e-mail
 
-### 2.4. What's the price / additional costs?
+### 2.3. What's the price / additional costs?
 
 > €99,00 annually, per website.
 
@@ -60,11 +60,11 @@ For regular use or less than 15 publications per day on average, there are no ad
 
 If you're running a high traffic real estate website, please contact [sales](info@compagnon.agency) for our large business & enterprise solutions.
 
-### 2.5. How to obtain a license?
+### 2.4. How to obtain a license?
 
 In order to retrieve your license, please contact [sales](info@compagnon.agency).
 
-### 2.6. Free trial
+### 2.5. Free trial
 
 When purchasing a license you have a free trial of two weeks. Within this period you're able to cancel your license at any time without costs.
 
