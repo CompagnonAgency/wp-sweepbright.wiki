@@ -1,5 +1,3 @@
-# Terms & Conditions
-
 ## 1. Warranty
 
 Our product is provided “as is” without warranty of any kind, expressed or implied. We shall not be liable for any damages, including but not limited to, direct, indirect, special, incidental or consequential damages or losses that occur out of the use or inability to use our products.
