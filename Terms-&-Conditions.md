@@ -20,7 +20,7 @@ This product may not be redistributed. Unauthorized copying of this plugin, via 
 
 ## 6. Refund policy
 
-If for any reason you are not happy with our product or service, simply let us know within 14 days of your purchase and we’ll refund 100% of your money. No questions asked. No refunds will be given after 14 days from the initial purchase. Please note that by purchasing one of our products, you agree to the terms of the Refund Policy.
+If for any reason you are not happy with our product or service, simply let us know within 14 days of your purchase and we’ll refund 100% of your money. No questions asked. No refunds will be given after 14 days from the initial purchase. Please note that by purchasing one of our product, you agree to the terms of the Refund Policy.
 
 ## 7. Price Changes
 Compagnon Agency reserves the right, at any time, to modify or discontinue, temporarily or permanently, a license with or without notice. Prices of all products are subject to change.
