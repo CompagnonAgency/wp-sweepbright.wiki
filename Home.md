@@ -9,7 +9,7 @@
 - PHP 7.3+
 - Dedicated, managed or fast WordPress hosting (ability to resize & crop large image files 10MB+)
 - [Advanced Custom Fields PRO](https://www.advancedcustomfields.com/pro/)
-- Yearly license (€99,00 annually, per website).
+- Yearly license ([contact sales](mailto:info@compagnon.agency))
 
 ### 1.2. Features
 
@@ -55,7 +55,7 @@ Whenever a publication is scheduled in SweepBright it will first connect to our 
 
 ### 2.3. What's the price / additional costs?
 
-> €99,00 annually, per website.
+> The plugin comes with a yearly subscription, dependent on the usage of our webhook server.
 
 Additional costs may occur depending on your usage of our webhook server.
 For regular use or less than 15 publications per day on average, there are no additional costs.
@@ -77,5 +77,3 @@ Our product is provided “as is” without warranty of any kind, expressed or i
 ## 4. Copyright
 
 Copyright (C) Compagnon Agency - All Rights Reserved.
-
-[[https://compagnon.agency/wp-content/themes/compagnon/assets/img/sweepbright.png | width=150px | alt=Compagnon SweepBright Certified Partner]]
