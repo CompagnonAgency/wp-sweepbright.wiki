@@ -17,7 +17,7 @@ Whenever a publication is scheduled in SweepBright it will first connect to our 
 
 ### 3. What's the price / additional costs?
 
-> €99,00 annually, per website.
+> The plugin comes with a yearly subscription, dependent on the usage of our webhook server.
 
 Additional costs may occur depending on your usage of our webhook server.
 For regular use or less than 15 publications per day on average, there are no additional costs.
